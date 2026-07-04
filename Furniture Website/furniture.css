@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Amatic+SC:wght@400;700&family=Dancing+Script:wght@400..700&family=Della+Respira&family=Fjalla+One&family=Fredericka+the+Great&family=Homemade+Apple&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Josefin+Slab:ital,wght@0,100..700;1,100..700&family=Lusitana:wght@400;700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prosto+One&family=Red+Rose:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sansita+Swashed:wght@300..900&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f8f8;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #3B5D50;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    z-index: 1000;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+h1.logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #F9BF29;
+}
+
+ul.header {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+.header a{
+    text-decoration: none;
+    color: white;
+}
+
+.header li:hover {
+    color: #F9BF29;
+}
+
+.header li:hover {
+    color: #F9BF29;
+}
+
+.home {
+    background-color: #3B5D50;
+    padding: 100px 150px;
+    gap: 50px;
+    display: flex;
+    margin-top: 50px;
+}
+
+
+.right img{
+    width: 600px;
+}
+
+button {
+    background-color: #ff6f61;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.btn{
+    margin-top: 30px;
+}
+.home-content h1{
+    font-size: 46px;
+    width: 500px;
+}
+.home-content{
+    margin-top: 90px;
+    color: white;
+    /* margin: 100px 0 0 200px; */
+}
+
+.home-content a{
+    margin-top: 20px;
+    background-color: #F9BF29;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-decoration: none; 
+}
+
+button:hover {
+    background-color: #d04a3d;
+}
+
+.New-arrivals {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.heading span {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ff6f61;
+}
+
+.heading h2 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card1 {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card1:hover {
+    transform: translateY(-5px);
+}
+
+.image {
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content {
+    padding: 15px;
+    text-align: left;
+}
+
+.title-price {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cart-rev {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review i {
+    color: #ffcc00;
+    font-size: 16px;
+}
+
+.cart i {
+    font-size: 20px;
+    color: #ff6f61;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.cart i:hover {
+    color: #d04a3d;
+}
+
+
+
+.about{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* gap: 1rem; */
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 50px;
+}
+.about span{
+    color: #ff6f61;
+    font-weight: 800;
+    font-size: 24px;
+}
+.abt-img img{
+    width: 70%;
+}
+.abt-cont p{
+    text-align: justify;
+    
+}
+.abt-cont{
+    padding-top: 50px;
+}
+
+
+.brand{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.brand img{
+    width: 100px;
+    filter:grayscale(1);
+}
+
+.newsbox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("./img/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 40vh;
+    
+  
+}
+.news-box{
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+}
+.newsbox h2{
+    color: #fff;
+   margin-top: 65px;
+}
+.news-box input{
+    width: 260px;
+    height: 34px;
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+.news-box button{
+    height: 54px;
+    padding: 0 32px;
+    text-transform: uppercase;
+    font-weight: 700;
+
+}
+
+    .footer{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(240px,auto));
+        gap: 1.2rem;
+        max-width: 1200px;
+        margin: auto;
+        margin-top: 30px;
+    }
+    .marakada{
+        width: 300px;
+        text-align: justify;
+    }
+    .marakada span{
+        color: #ff6f61;
+    }
+
+    .icons i{
+        font-size: 24px;  
+    }
+
+
+.copyrights{
+   text-align: center;
+   /* margin: 30px 0; */
+   background-color: #3B5D50;
+   padding: 30px 0;
+   gap: 30px;
+
+}
+.copyrights span,i{
+    color: white;
+}
+.c2{
+    margin-top: 10px;
+    font-size: 26px;
+}
+.fa-x-twitter{
+    padding: 0 12px;
+   
+}
